@@ -1,0 +1,3 @@
+[submodule "Kardex"]
+	path = Kardex
+	url = https://github.com/norieticona-cmd/Kardex.git
